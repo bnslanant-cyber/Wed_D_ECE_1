@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body{
+    color: #CE93D8;
+    background-color: #FBDA61;
+    background-image: linear-gradient(45deg, #FBDA61 0%, #FF5ACD 100%);
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 40px;
+    /* background-color: chartreuse; */
+    /* background-color: #3EECAC; */
+    /* background-image: linear-gradient(19deg, #3EECAC 0%, #EE74E1 100%); */
+    background-color: #08AEEA;
+    background-image: linear-gradient(90deg, #08AEEA 0%, #2AF598 100%);
+}
+
+.nav1{
+    color: #2AF598;
+}
+
+.nav2{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.nav2 a{
+    color: #18FFFF;
+    font-size: 20px;
+}
+
+.box{
+    margin: 5px;
+    padding: 5px;
+    float: left;
+    width: 200px;
+    height: 240px;
+    border-radius: 5px;
+    /* background-color: chocolate; */
+    background-color: #4158D0;
+    background-image: linear-gradient(43deg, #4158D0 0%, #C850C0 46%, #FFCC70 100%);
+    /* background-color: #FF9A8B; */
+    /* background-image: linear-gradient(90deg, #FF9A8B 0%, #FF6A88 55%, #FF99AC 100%); */
+}
+
+.box img{
+    border-radius: 5px;
+    margin: 5px;
+    width: 94%;
+    height: 70%;
+}
+
+.prize{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buy button img{
+    width: 25px;
+    height: 25px;
+}
+
+.buy button{
+    width: 120px;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    /* background-color: blue; */
+    background-color: #A9C9FF;
+    background-image: linear-gradient(180deg, #A9C9FF 0%, #FFBBEC 100%);
+}
